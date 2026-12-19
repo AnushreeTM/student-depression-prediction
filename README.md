@@ -43,4 +43,4 @@ student-depression-prediction/
 📈 Key Takeaways
 A simple, interpretable model (Logistic Regression) matched or beat more complex ensembles — valuable when the results need to be explained to non-technical stakeholders.
 Recall was prioritised over raw accuracy given the sensitive, screening nature of the problem.
-Feature-importance analysis surfaced the academic and lifestyle factors most associated with student wellbeing.
+Feature-importance analysis surfaced the academic and lifestyle factors most associated with student wellbeing.  
