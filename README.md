@@ -9,7 +9,7 @@ Framework: CRISP-DM (Business Understanding → Data Understanding → Data Prep
 Best model: Logistic Regression — 84.6% accuracy
 🛠️ Tech Stack
 
-Show Image Show Image Show Image Show Image Show Image Show Image Show Image
+Show Image Show Image Show Image Show Image Show Image Show Image Show Image.   
 
 🔎 Workflow (CRISP-DM)
 Business Understanding — framed the problem: predict depression to support early student wellbeing interventions.
